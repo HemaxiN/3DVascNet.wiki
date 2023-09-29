@@ -38,16 +38,16 @@
 
 * (OPTIONAL) Select an image using the horizonal slider for which several ROIs need to be defined, then click on the "Select ROI" button, insert the names of the ROIs to be annotated. The names should be separated by commas and should not have spaces between them: 
 
-![](https://github.com/HemaxiN/3DVascNet/blob/main/images/roi1.png)
+![](https://github.com/HemaxiN/3DVascNet/blob/main/images/roi1.PNG)
 
 Thereafter, manually select each ROI after clicking on the ROI name on the right. Using the left mouse button, add points to define the ROI for the selected region name: 
 
-![](https://github.com/HemaxiN/3DVascNet/blob/main/images/roi2.png)
+![](https://github.com/HemaxiN/3DVascNet/blob/main/images/roi2.PNG)
 
 The region can be corrected clicking the right mouse button while placed on top of a previously defined point. After selecting the first ROI, click on another region name from the list on the right and add the points to define the ROI. When all ROIs are defined click on the "Done" button:
 
-![](https://github.com/HemaxiN/3DVascNet/blob/main/images/roi3.png)
-![](https://github.com/HemaxiN/3DVascNet/blob/main/images/roi4.png)
+![](https://github.com/HemaxiN/3DVascNet/blob/main/images/roi3.PNG)
+![](https://github.com/HemaxiN/3DVascNet/blob/main/images/roi4.PNG)
 
 * Click on the "Quantify" button to perform 3D vasculature quantification. Output messages in the console will allow to monitor the quantification process. 3D skeletons will be automatically saved in the results folder, as .tif files with the "Skeleton\_" prefix in their names. 
 * Once finished, click on the "Save the Results" button, which will save a vessel\_features.csv file in the results folder containing the computed features:

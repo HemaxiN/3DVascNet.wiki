@@ -10,7 +10,7 @@
 
 # **2: Loading the Images**
 
-* Click on the "Load Image(s)" button and select the directory containing the images that will be analyzed. Currently, our software supports .tif and .czi files, each image must have three-dimensions (X,Y,Z), and one channel representing the blood vessels. The images' names should have a prefix denoting its group. This is important to later visualize the distributions of the vascular features  by grouping images belonging to the same group.
+* Click on the "Load Image(s)" button and select the directory containing the images that will be analyzed. Currently, our software supports .tif and .czi files, each image must have three-dimensions (X,Y,Z), and one channel representing the blood vessels. The images' names should have a prefix denoting its group (for instance 'GroupName_Image1.tif). This is important to later visualize the distributions of the vascular features  by grouping images belonging to the same group.
 * Apart from the images, this directory should also contain a resolution.xlsx file with the information, for each image, about the voxel's physical size (in $\mu m$) along the x, y and z axes. 
 
 ![](https://github.com/HemaxiN/3DVascNet/blob/main/images/files.PNG)

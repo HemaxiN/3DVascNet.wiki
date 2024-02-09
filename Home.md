@@ -11,7 +11,7 @@
 # **2: Loading the Images**
 
 * Click on the "Load Image(s)" button and select the directory containing the images that will be analyzed. Currently, our software supports .tif and .czi files, each image must have three-dimensions (X,Y,Z), and one channel representing the blood vessels. The images' names should have a prefix denoting its group (for instance 'GroupName_Image1.tif). This is important to later visualize the distributions of the vascular features  by grouping images belonging to the same group.
-* Apart from the images, this directory should also contain a resolution.xlsx file with the information, for each image, about the voxel's physical size (in $\mu m$) along the x, y and z axes. 
+* Apart from the images, this directory should also contain a resolution.xlsx file with the information, for each image, about the voxel's physical size (in $\mu m$) along the x, y and z axes. Moreover, this file should contain two additional columns representing the image pre-processing parameters, perceqmin and perceqmax. Adjustment of these parameters is OPTIONAL, as we recommend using 1 and 99 for P6 retinas, and 0.5 and 99.5 for adult retinas. Even if the recommended parameters are used, they need to be defined in the resolution.xlsx file.
 
 ![](https://github.com/HemaxiN/3DVascNet/blob/main/images/files.PNG)
 ![](https://github.com/HemaxiN/3DVascNet/blob/main/images/resolutionfile.PNG)

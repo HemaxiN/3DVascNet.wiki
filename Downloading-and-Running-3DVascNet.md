@@ -25,7 +25,7 @@ If segmentation masks for certain images already exist in the results folder, th
 
 # **1: Downloading and Launching the Application**
 
-* Download the 3dvascnet.zip available [here](https://huggingface.co/Hemaxi/3DVascNet/blob/main/3dvascnet.zip) (It is currently available for Windows).
+* Download the 3dvascnet.zip available [here](https://huggingface.co/Hemaxi/3DVascNet/tree/main) (It is currently available for Windows).
 * Extract the files in your working directory, this will create a folder named 3dvascnet with the application files.
 * To start the application, double-click on the 3dvascnet.exe file, two windows will open: a console that will display output and error messages, and the main GUI:
 

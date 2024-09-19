@@ -1,4 +1,4 @@
-# 3DVascNetV2.0 release notes - 19/09/2024
+# 3DVascNetV3.0 release notes - 19/09/2024
 
 ## Updates
 

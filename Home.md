@@ -1,4 +1,15 @@
-# 3DVascNetV2.0 release notes - Software Update: GPU Support and Segmentation Efficiency
+# 3DVascNetV2.0 release notes - 19/09/2024
+
+## Updates
+
+- **Corrected ROI name saving**: Fixed an issue where ROI names were not being saved correctly for input .czi files.
+- **New features in the output .csv file**:
+  - **ROI_volume**: Added functionality to output the volume of the ROI (in voxels).
+  - **Branching Points**: Added functionality to output the absolute number of branching points within the ROI.
+
+
+
+# 3DVascNetV2.0 release notes - Software Update: GPU Support and Segmentation Efficiency - 16/09/2024
 
 We’ve made several updates to improve the software. Here’s what’s new:
 
@@ -26,7 +37,7 @@ If segmentation masks for certain images already exist in the results folder, th
 
 # **1: Downloading and Launching the Application**
 
-* Download the 3dvascnetV2.0.zip available [here](https://huggingface.co/Hemaxi/3DVascNet/tree/main) (It is currently available for Windows).
+* Download the 3dvascnetV3.0.zip available [here](https://huggingface.co/Hemaxi/3DVascNet/tree/main) (It is currently available for Windows).
 * Extract the files in your working directory, this will create a folder named 3dvascnet with the application files.
 * To start the application, double-click on the 3dvascnet.exe file, two windows will open: a console that will display output and error messages, and the main GUI:
 

@@ -4,7 +4,7 @@
 
 - **Corrected ROI name saving**: Fixed an issue where ROI names were not being saved correctly for input .czi files.
 - **New features in the output .csv file**:
-  - **ROI_volume**: Added functionality to output the volume of the ROI (in µm^3).
+  - **ROI_volume**: Added functionality to output the volume of the ROI (in µm³).
   - **Branching Points**: Added functionality to output the absolute number of branching points within the ROI.
 
 

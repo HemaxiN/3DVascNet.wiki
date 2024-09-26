@@ -1,3 +1,13 @@
+# 3DVascNetV4.0 release notes - 26/09/2024
+
+## Updates
+
+- The ROI volume in the output .csv file is in µm³
+- Fixed the typos in the y-axis titles of the boxplots:
+  (i) Vascular Density: "Vascular volume/ROI volume (%)" instead of "Vascular area/ROI area (%)"
+  (ii) Branching Density: "Branching Points Density (#/µm³)" instead of "Branching Points Density (#/µm²)"
+
+
 # 3DVascNetV3.0 release notes - 19/09/2024
 
 ## Updates

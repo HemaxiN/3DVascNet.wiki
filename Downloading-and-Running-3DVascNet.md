@@ -1,3 +1,12 @@
+# 3DVascNetV5.0 release notes - 16/08/2025 (Latest)
+
+## Updates
+
+- Key Change: This version does not perform the resizing pre-processing step.
+- Why: We observed that for some datasets (e.g., brain vasculature, mouse allantois explants), segmentation results are better without resizing.
+- Recommendation: We suggest testing both 3DVascNetV4.0 and 3DVascNetV5.0 on your dataset to determine which version provides the best results.
+
+
 # 3DVascNetV4.0 release notes - 26/09/2024
 
 ## Updates
